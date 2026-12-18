@@ -1,5 +1,12 @@
 # @hareru/playground
 
+## 0.0.14
+
+### Patch Changes
+
+- Updated dependencies [c9e3b72]
+  - @hareru/ui@0.8.5
+
 ## 0.0.13
 
 ### Patch Changes
