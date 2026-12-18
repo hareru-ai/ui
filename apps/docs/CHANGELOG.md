@@ -1,5 +1,13 @@
 # @hareru/docs
 
+## 0.0.15
+
+### Patch Changes
+
+- Updated dependencies [c9e3b72]
+  - @hareru/ui@0.8.5
+  - @hareru/registry@0.4.2
+
 ## 0.0.14
 
 ### Patch Changes
