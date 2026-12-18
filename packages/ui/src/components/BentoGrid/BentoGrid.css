@@ -5,6 +5,8 @@
 }
 
 .hui-bento-grid .react-grid-item {
+  left: 0;
+  top: 0;
   transition: all var(--hui-duration-normal) ease;
   transition-property: left, top, width, height;
 }
@@ -41,8 +43,15 @@
   opacity: 0;
 }
 
-.hui-bento-grid .react-grid-item:hover > .react-resizable-handle {
+.hui-bento-grid .react-grid-item:hover > .react-resizable-handle,
+.hui-bento-grid .react-grid-item > .react-resizable-handle:focus,
+.hui-bento-grid .react-grid-item > .react-resizable-handle:focus-visible {
   opacity: 1;
+}
+
+.hui-bento-grid .react-grid-item > .react-resizable-handle:focus-visible {
+  outline: 2px solid var(--hui-color-ring);
+  outline-offset: -2px;
 }
 
 .hui-bento-grid .react-grid-item > .react-resizable-handle::after {
